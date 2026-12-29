@@ -60,6 +60,24 @@ public class ShoppingCartService
         return getByUserId(userId);
     }
 
+    public ShoppingCart updateQuantity(int userId, int productId, int quantity)
+    {
+        CartItem item = shoppingCartRepository.findByUserIdAndProductId(userId, productId);
+        if(item != null){
+            if(quantity == 0)
+
+            {
+                shoppingCartRepository.delete(item);
+            }
+            if (quantity != 0)
+            {
+                item.setQuantity(quantity);
+                shoppingCartRepository.save(item);
+            }
+        }
+        return getByUserId(userId);
+    }
+
 
 
     }
