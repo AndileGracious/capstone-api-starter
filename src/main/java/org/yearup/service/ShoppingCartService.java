@@ -34,4 +34,22 @@ public class ShoppingCartService
     }
 
     // add additional methods here
+
+    public ShoppingCart addProduct(int userId, int productId){
+        CartItem item = shoppingCartRepository.findByUserIdAndProductId(userId, productId);
+
+        if (item == null)
+        {
+            item = new CartItem();
+            item.setUserId(userId);
+            item.setProductId(productId);
+            item.setQuantity(1);
+        }
+        if (item.getQuantity() > 0 && item.getCartItemId() !=0){
+            item.setQuantity(item.getQuantity() + 1);
+        }
+
+    shoppingCartRepository.save(item);
+    return getByUserId(userId);
 }
+    }
