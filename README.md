@@ -78,6 +78,8 @@ It handles categories, products, users, and a shopping cart.
 
 - Java 17 (Amazon Corretto), the version used in class.
 - IntelliJ IDEA Community Edition: <https://www.jetbrains.com/idea/download/>
+- MySQL for the database
+- Insomnia for testing API requests
 
 ### Running the application
 
@@ -102,22 +104,16 @@ It handles categories, products, users, and a shopping cart.
 
 - Java 17
 - IntelliJ IDEA
-<!-- Add anything else you used: a library, Maven plugins, an external tool. For a console app this list is short. That is fine. -->
+- Spring Boot
+- REST API
+- MySQL
+- Insomnia
+- Git and GitHub
 
 ## Demo
 
-<!-- Pictures of the app running: the console for a console app, Insomnia or Swagger for an API.
-     Screenshots are enough; a GIF is a bonus.
-     1. Create a folder named `images` at the project root, next to `pom.xml`.
-     2. Take screenshots of the app in the IntelliJ console (the menu, one feature, one error message):
-          Windows: Win + Shift + S, drag a rectangle, then paste into Paint and save as PNG, or open the
-                   notification and save. Save into the `images` folder.
-          Mac:     Shift + Cmd + 4, drag a rectangle. The file lands on the Desktop; move it into `images`.
-     3. Name the files by what they show: `images/menu.png`, `images/search.png`.
-     4. Reference each one below with a relative path. No spaces in file names.
-     5. Commit the images with the rest of your work (Git > Commit shows them as unversioned files: tick them).
-     Optional GIF: LICEcap (free, Windows and Mac, <https://www.cockos.com/licecap/>) records a region of the
-     screen straight to a .gif. Keep it under 10 seconds and under 10 MB, save it into `images`. -->
+<img width="956" height="529" alt="Screenshot 2026-12-30 224213" src="https://github.com/user-attachments/assets/6262177a-212c-4515-b2df-f07cfb58fcc7" />
+
 
 ![Main menu](images/menu.png)
 
@@ -134,27 +130,18 @@ It handles categories, products, users, and a shopping cart.
 ```
 
 ## Future Work
-
-<!-- What you would add or fix next, one bullet each. Unfinished bonuses belong here. -->
-
-- 
-- 
+- Decorate my project
+- Do all the extra work
 
 ## Resources
 
-<!-- What helped you: the workbook, the week's hub pages, a tutorial, a documentation page. Real links. -->
-
 - Java YearUp Fall 2026 hub: <https://raymaroun.github.io/yearup-java-fall2026/>
-- 
+- Visual Hub from Raymod
 
 ## Author
 
-<!-- Your name and, if you like, your GitHub profile link. For a team workshop, one line per person with what each one built. -->
-
-- **Your Name**
+- **ANDILE NCUBE**
 
 ## Thanks
 
-<!-- Optional. The people who helped: the instructor, a classmate who debugged with you, a mentor. -->
-
-- Thank you to ... for ...
+- Thank you to Raymond for being a great instructor and providing all the resources needed always.
