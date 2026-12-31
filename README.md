@@ -9,21 +9,37 @@ It handles categories, products, users, and a shopping cart.
 
 ## Features
 -POST /register: registers a new user
+
 -POST /login: logs in and returns a token
+
 -GET /categories: shows all categories
+
 -GET /categories/{id}: shows one category by id
+
 -GET /categories/{id}/products: shows products in one category
+
 -POST /categories: admin adds a category
+
 -PUT /categories/{id}: admin updates a category
+
 -DELETE /categories/{id}: admin deletes a category
+
 -GET /products: shows products and can search/filter by category, price, and subcategory
+
 -GET /products/{id}: shows one product by id
+
 -POST /products: admin adds a product
+
 -PUT /products/{id}: admin updates a product
+
 -DELETE /products/{id}: admin deletes a product
+
 -GET /cart: shows logged-in user's cart
+
 -POST /cart/products/{productId}: adds a product to cart
+
 -PUT /cart/products/{productId}: updates product quantity in cart
+
 -DELETE /cart: clears the cart
 
 
@@ -32,16 +48,27 @@ It handles categories, products, users, and a shopping cart.
 
 ## User Stories
 -As a user, I want to view all categories so I can browse the store.
+
 -As a user, I want to view one category by id so I can see category details.
+
 -As a user, I want to view products in a category so I can find products in that category.
+
 -As an admin, I want to add a category so I can add new sections to the store.
+
 -As an admin, I want to update a category so I can fix or change category details.
+
 -As an admin, I want to delete a category so I can remove categories that are no longer needed.
+
 -As a user, I want to search and filter products correctly so I can find products by category, price, and subcategory.
+
 -As an admin, I want product updates to save correctly so stock and other product details stay correct.
+
 -As a user, I want to view my cart so I can see products I added.
+
 -As a user, I want to add a product to my cart so I can buy it later.
+
 -As a user, I want to update product quantity in my cart so I can change how many I want.
+
 -As a user, I want to clear my cart so I can remove all products from my cart.
 
 
