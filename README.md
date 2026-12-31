@@ -1,33 +1,49 @@
-# Project Title
+# Capstone API Starter
 
 ## Description of the Project
 This is a Java Spring Boot back end for an online grocery store.
 It handles categories, products, users, and a shopping cart.
 
 
-![Class Diagram](images/class-diagram.png)
+
 
 ## Features
+-POST /register: registers a new user
+-POST /login: logs in and returns a token
+-GET /categories: shows all categories
+-GET /categories/{id}: shows one category by id
+-GET /categories/{id}/products: shows products in one category
+-POST /categories: admin adds a category
+-PUT /categories/{id}: admin updates a category
+-DELETE /categories/{id}: admin deletes a category
+-GET /products: shows products and can search/filter by category, price, and subcategory
+-GET /products/{id}: shows one product by id
+-POST /products: admin adds a product
+-PUT /products/{id}: admin updates a product
+-DELETE /products/{id}: admin deletes a product
+-GET /cart: shows logged-in user's cart
+-POST /cart/products/{productId}: adds a product to cart
+-PUT /cart/products/{productId}: updates product quantity in cart
+-DELETE /cart: clears the cart
 
-<!-- One bullet per thing the app can do, in the order of your menu. Mark bonuses.
-     For an API (Capstone 3), one line per endpoint instead: method, path, what it does.
-     Be honest: list what works. If something is half done, say so under Future Work instead.
-     Example:
-     - Shows every product in the store
-     - Searches products by name (bonus) -->
 
-- 
-- 
-- 
+
+
 
 ## User Stories
+-As a user, I want to view all categories so I can browse the store.
+-As a user, I want to view one category by id so I can see category details.
+-As a user, I want to view products in a category so I can find products in that category.
+-As an admin, I want to add a category so I can add new sections to the store.
+-As an admin, I want to update a category so I can fix or change category details.
+-As an admin, I want to delete a category so I can remove categories that are no longer needed.
+-As a user, I want to search and filter products correctly so I can find products by category, price, and subcategory.
+-As an admin, I want product updates to save correctly so stock and other product details stay correct.
+-As a user, I want to view my cart so I can see products I added.
+-As a user, I want to add a product to my cart so I can buy it later.
+-As a user, I want to update product quantity in my cart so I can change how many I want.
+-As a user, I want to clear my cart so I can remove all products from my cart.
 
-<!-- The stories you worked from, one per bullet, in the format you learned in Workbook 3b:
-     As a [type of user], I want [some goal] so that [some reason].
-     Same text as the cards on your GitHub project board. -->
-
-- As a ..., I want ..., so that ...
-- As a ..., I want ..., so that ...
 
 ## Setup
 
