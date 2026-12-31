@@ -23,6 +23,8 @@ public class ShoppingCartService
     public ShoppingCart getByUserId(int userId)
     {
         // load the user's cart rows, look up each product, and build the ShoppingCart
+        // for each loop takes one row at a time. Row has productId , make item, look up product set quantity and add item to cart
+
         ShoppingCart cart = new ShoppingCart();
         var rows = shoppingCartRepository.findByUserId(userId);
         for (CartItem row : rows){
@@ -35,6 +37,8 @@ public class ShoppingCartService
     }
 
     // add additional methods here
+    // check first if user already has product, if not make new cartItem, set userId,productId,quantity 1
+    // If item alredy exists it has cartItemId and quantity is +1
 
     public ShoppingCart addProduct(int userId, int productId){
         CartItem item = shoppingCartRepository.findByUserIdAndProductId(userId, productId);
@@ -53,12 +57,16 @@ public class ShoppingCartService
     shoppingCartRepository.save(item);
     return getByUserId(userId);
 }
+
+//Clear cart deletes all cart rows for this user and returns empty cart
     @Transactional
     public ShoppingCart clearCart(int userId)
     {
         shoppingCartRepository.deleteByUserId(userId);
         return getByUserId(userId);
     }
+
+    // find item in user cart. If quantity ia 0 delete item. Other quantity sets exact number and saves.
 
     public ShoppingCart updateQuantity(int userId, int productId, int quantity)
     {

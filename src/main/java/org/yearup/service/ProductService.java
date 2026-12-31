@@ -17,11 +17,21 @@ public class ProductService
         this.productRepository = productRepository;
     }
 
+
+    // Bug 1 fix: category products, or all products if no category is selected
+    // Check minPrice, maxPrice, subCategory only if user chose them
+    // Empty filter means product stays
+
     public List<Product> search(Integer categoryId, BigDecimal minPrice, BigDecimal maxPrice, String subCategory)
     {
-        List<Product> products = categoryId != null
-                ? productRepository.findByCategoryId(categoryId)
-                : productRepository.findAll();
+        List<Product> products;
+
+        if (categoryId != null){
+            products = productRepository.findByCategoryId(categoryId);
+        } else {
+            products = productRepository.findAll();
+        }
+
 
         return products.stream()
                        .filter(p -> minPrice == null || p.getPrice().compareTo(minPrice) >= 0)
@@ -45,6 +55,10 @@ public class ProductService
         product.setProductId(0);
         return productRepository.save(product);
     }
+
+    // Bug 2 fix: find existing product by Id
+    // Copy every new field onto existing, including stock
+    // Save existing back to database
 
     public Product update(int productId, Product product)
     {
